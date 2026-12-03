@@ -17,11 +17,16 @@
     "productName": "PrivaHost Claude",
     "icon": "icon.png",
     "files": ["main.js", "icon.png"],
-    "artifactName": "PrivaHost-Claude-macOS-${arch}.${ext}",
     "mac": {
       "target": ["zip"],
       "category": "public.app-category.productivity",
-      "identity": null
+      "identity": null,
+      "artifactName": "PrivaHost-Claude-macOS-${arch}.${ext}"
+    },
+    "win": {
+      "target": [{ "target": "zip", "arch": ["x64"] }],
+      "signAndEditExecutable": false,
+      "artifactName": "PrivaHost-Claude-Windows-${arch}.${ext}"
     }
   }
 }
