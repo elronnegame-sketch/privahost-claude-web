@@ -1,0 +1,27 @@
+{
+  "name": "privahost-claude",
+  "version": "1.0.0",
+  "description": "Claude (claude.ai) dans une fenêtre dédiée aux couleurs de PrivaHost, compatible macOS 10.13+",
+  "main": "main.js",
+  "author": "PrivaHost",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "26.6.10",
+    "electron-builder": "24.13.3"
+  },
+  "build": {
+    "appId": "fr.privahost.claude",
+    "productName": "PrivaHost Claude",
+    "icon": "icon.png",
+    "files": ["main.js", "icon.png"],
+    "artifactName": "PrivaHost-Claude-macOS-${arch}.${ext}",
+    "mac": {
+      "target": ["zip"],
+      "category": "public.app-category.productivity",
+      "identity": null
+    }
+  }
+}
